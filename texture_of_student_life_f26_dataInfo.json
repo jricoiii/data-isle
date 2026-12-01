@@ -1,0 +1,29 @@
+{
+  "name": "texture_of_student_life_f26",
+  "info": [
+    "Ohlone College · Texture of Student Life Survey · Fall 2026.",
+    "This export contains responses submitted from November 19 through December 1, 2026. Each row represents one submission with at least one survey answer.",
+    "Of 373 submissions, one contained only a timestamp. The analysis includes 372 responses. Of these, 357 answered every item and 15 answered some items. Timestamps are omitted.",
+    "Blank cells indicate skipped questions. Zero paid work hours is a valid answer. “Not sure” and “I can't recall ever doing this” are recorded answers.",
+    "The survey describes the students who responded. Comparisons can reveal associations. The survey design does not establish causation or representativeness."
+  ],
+  "variables": {
+    "engaging_activities": "Q1. During the past 30 days, how often did you take part in activities that you found interesting or engaging?",
+    "enjoyable_activities": "Q2. During the past 30 days, how often did you spend time doing things you genuinely enjoyed?",
+    "nature_recency": "Q3. When did you most recently spend time outdoors enjoying nature? Time intervals run from most recent to longest ago. The final category indicates uncertainty about ever doing the activity.",
+    "creative_recency": "Q4. When did you most recently spend time making or doing something you considered creative? Time intervals run from most recent to longest ago. The final category indicates uncertainty about ever doing the activity.",
+    "tried_new_activity": "Q5. During the past 30 days, did you choose to try an activity or experience that was new to you, outside of your required schoolwork?",
+    "in_person_gathering": "Q6. During the past 30 days, did you take part in an in-person gathering with family, friends, or a community group?",
+    "desired_opportunity": "Q7. Which of the following would you most like to have more opportunities to do in your life right now?",
+    "biggest_obstacle": "Q8. What is the biggest obstacle preventing you from doing more of the activities you want to do?",
+    "free_time": "Q9. Right now, how much free time do you have for activities you personally want to do? “No free time” represents the survey answer “None”.",
+    "life_control": "Q10. Right now, how much control do you feel you have over the direction your life is taking? “No control” represents the survey answer “None”.",
+    "support_network_size": "Q11. How many people could you turn to for personal support if you needed it? The response options are grouped counts. The highest group is open-ended.",
+    "knows_role_model": "Q12. Do you personally know someone whose life or accomplishments inspire you or give you ideas about what you might want to do with your own life?",
+    "five_year_hope": "Q13. When you think about your life over the next five years, how hopeful do you feel?",
+    "bay_area_connection": "Q14. How connected do you feel to the Bay Area?",
+    "paid_work_hours": "Q15. During the past seven days, approximately how many hours did you spend working at a paid job? Numeric hours in the past seven days, including zero. Blank means the question was skipped.",
+    "regular_caregiver": "Q16. Do you regularly provide care for a child, an older adult, or another person who depends on you?",
+    "age_group": "Q17. What is your age?"
+  }
+}
