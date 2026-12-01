@@ -24,6 +24,6 @@
     "bay_area_connection": "Q14. How connected do you feel to the Bay Area?",
     "paid_work_hours": "Q15. During the past seven days, approximately how many hours did you spend working at a paid job? Numeric hours in the past seven days, including zero. Blank means the question was skipped.",
     "regular_caregiver": "Q16. Do you regularly provide care for a child, an older adult, or another person who depends on you?",
-    "age_group": "Q17. What is your age?"
+    "age_group": "Q17. What is your age? Responses are grouped into 19 or younger (Under 18 and 18–19), 20–21, and 22 or older (22–25 and Over 25)."
   }
 }
